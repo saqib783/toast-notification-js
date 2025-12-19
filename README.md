@@ -7,6 +7,8 @@ It shows small popup messages for Success, Error, and Invalid actions with smoot
 
 Perfect for beginners who want to understand DOM manipulation, CSS animations, and event handling.
 
+https://github.com/saqib783/toast-notification-js/blob/49f2d508ad418977ffbd8befbca2dc28d2b32391/Screenshot%20(1096).png
+
 🚀 Features
 
 ✅ Success, Error, and Invalid notifications
